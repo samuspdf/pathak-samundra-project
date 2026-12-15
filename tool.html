@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Annapurna Trek Budget Calculator</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <p class="site-name">Trail to Annapurna Base Camp</p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">The trek</a></li>
+        <li><a href="tool.html" class="current" aria-current="page">Budget calculator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Trek Budget Calculator</h1>
+
+    <p class="intro">
+      Put in how many days you'll be on the trail, about how much you'll spend per day on
+      food, lodging and your guide, and your total budget. The calculator lists every day of
+      the trek with a running total, so you can see <em>which day</em> you'd run out of money.
+    </p>
+
+    <section class="calc">
+      <h2>Your numbers</h2>
+
+      <div class="field">
+        <label for="numDays">Number of days</label>
+        <input type="number" id="numDays" min="1" max="60" step="1" placeholder="7">
+      </div>
+
+      <div class="field">
+        <label for="dailySpending">Spending per day</label>
+        <input type="number" id="dailySpending" min="0" step="0.01" placeholder="60">
+      </div>
+
+      <div class="field">
+        <label for="totalBudget">Total budget</label>
+        <input type="number" id="totalBudget" min="0" step="0.01" placeholder="450">
+      </div>
+
+      <div class="field">
+        <label for="currency">Currency</label>
+        <select id="currency">
+          <option value="USD">US dollars ($)</option>
+          <option value="NPR">Nepali rupees (Rs)</option>
+        </select>
+      </div>
+
+      <button type="button" id="calculateBtn" class="btn">Calculate</button>
+    </section>
+
+    <section id="results" aria-live="polite">
+      <h2>Results</h2>
+      <p id="message" class="message">Nothing yet. Fill in the boxes and press Calculate.</p>
+      <ul id="dayList" class="day-list"></ul>
+    </section>
+
+    <p class="note">
+      Days shown in <strong>bold blue</strong> are the ones where the running total goes past your
+      budget. Teahouse prices go up the higher you climb, so budget a little more for the
+      days near base camp. Check current permit fees on the
+      <a href="https://ntb.gov.np/">Nepal Tourism Board website</a>, or go back to the
+      <a href="index.html">trek guide</a> for the day-by-day plan.
+      (The script uses <code>Number()</code> to turn what you type into numbers.)
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Samundra Pathak, COMP SCI 120, Fall 2026.</p>
+  </footer>
+</body>
+</html>
