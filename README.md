@@ -60,10 +60,7 @@ Photos (resized to 1280 px wide; the original files were not changed):
 - **View from Chhomrong** (`images/chhomrong-view.jpg`): "ABC - View north from Chhomrong on the Annapurna Base Camp trek, Nepal, 2016" by Josep M. Gracia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ABC_-_View_north_from_Chhomrong_on_the_Annapurna_Base_Camp_trek,_Nepal,_2016.jpg)
 - **Painted trail marker** (`images/abc-sign.jpg`): "Annapurna Base Camp sign" by Dronych, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp_sign.jpg)
 
-Code:
-
-- *(List any code, tutorials or AI tools you used here, following the course syllabus.)*
-
 ## Reflection
 
-*(Write 3–4 sentences in your own words: the hardest problem and how you solved it, and which MDN test helped most.)*
+The hardest problem was checking the number of days in the calculator. Initially, an empty box with no input was treated as 0 instead of an error, because Number("") returns 0. Also having a huge number of days would fill the page with hundreds of list items. I fixed this by checking whether the box was empty before converting it, then using an if/else if chain to show different messages for fewer than 5 days and more than 15. The MDN Conditionals test helped the most here because practicing else if made it easy to see how to give each kind of input a separate output.
+
