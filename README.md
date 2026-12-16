@@ -2,7 +2,7 @@
 
 **Theme:** Travel, a guide to the Annapurna Base Camp trek in Nepal, plus a trek budget calculator.
 
-**Live site:** https://USERNAME.github.io/pathak-samundra-project/ *(replace USERNAME after publishing with GitHub Pages)*
+**Live site:** https://samuspdf.github.io/pathak-samundra-project/
 
 **How to use the tool:** On the Budget calculator page, enter the number of days on the trail, your spending per day and your total budget, pick US dollars or Nepali rupees, and press **Calculate**. You'll see the cost of each day and whether the trek is over or under budget.
 
