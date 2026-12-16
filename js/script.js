@@ -31,26 +31,32 @@ function calculate() {
   spendingInput.classList.remove("invalid");
   budgetInput.classList.remove("invalid");
 
-  let hasError = false;
+  let errorText = "";
 
   const days = Number(daysInput.value);
-  if (isBadNumber(daysInput.value) || days < 1 || days > 60 || days % 1 !== 0) {
+  if (isBadNumber(daysInput.value) || days % 1 !== 0) {
     daysInput.classList.add("invalid");
-    hasError = true;
+    errorText = "Days has to be a whole number. ";
+  } else if (days < 5) {
+    daysInput.classList.add("invalid");
+    errorText = "Impossible to do it. The trek takes at least 5 days. ";
+  } else if (days > 15) {
+    daysInput.classList.add("invalid");
+    errorText = "More than 15 days is too much. You would get fatigued. ";
   }
 
   if (isBadNumber(spendingInput.value)) {
     spendingInput.classList.add("invalid");
-    hasError = true;
+    errorText = errorText + "Spending per day can't be blank or negative. ";
   }
 
   if (isBadNumber(budgetInput.value)) {
     budgetInput.classList.add("invalid");
-    hasError = true;
+    errorText = errorText + "Budget can't be blank or negative. ";
   }
 
-  if (hasError) {
-    message.textContent = "Check the boxes outlined in dark blue. Days has to be a whole number from 1 to 60, and spending and budget can't be blank or negative.";
+  if (errorText !== "") {
+    message.textContent = errorText;
     message.classList.add("error");
   } else {
     const dailySpending = Number(spendingInput.value);
